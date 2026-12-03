@@ -133,6 +133,15 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
   background: var(--surface); border: 1px solid var(--line);
 }
 .samples figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--muted); }
+.samples figcaption a { color: var(--accent); }
+.video-link { position: relative; display: block; }
+.video-link .play {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: 10px 20px; border-radius: 999px; white-space: nowrap;
+  background: var(--accent); color: #fff; font-weight: 500; font-size: 0.95rem;
+  box-shadow: 0 10px 30px -10px rgba(29, 43, 54, 0.5); transition: 0.2s;
+}
+.video-link:hover .play { background: #2479ad; }
 
 /* Split */
 .split { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 48px; }
