@@ -157,6 +157,30 @@
       </div>
     </section>
 
+    <section id="reels" class="wrap">
+      <h2>Reels</h2>
+      <p class="narrow-text">Short-form videos I shot and edited for art spaces and brands.</p>
+      <div class="grid four reels">
+        <figure>
+          <video src="assets/video/artunity-showroom.mp4" poster="assets/video/artunity-showroom.jpg" controls playsinline preload="none"></video>
+          <figcaption>Artunity · Showroom opening</figcaption>
+        </figure>
+        <figure>
+          <video src="assets/video/artunity-nowruz.mp4" poster="assets/video/artunity-nowruz.jpg" controls playsinline preload="none"></video>
+          <figcaption>Artunity · Nowruz 1404</figcaption>
+        </figure>
+        <figure>
+          <video src="assets/video/sara-asbaghi-studio.mp4" poster="assets/video/sara-asbaghi-studio.jpg" controls playsinline preload="none"></video>
+          <figcaption>Sara Asbaghi · Studio visit</figcaption>
+        </figure>
+        <figure>
+          <video src="assets/video/khaneh-azarestan.mp4" poster="assets/video/khaneh-azarestan.jpg" controls playsinline preload="none"></video>
+          <figcaption>1400 Khaneh · Azarestan</figcaption>
+        </figure>
+      </div>
+      <a class="btn ghost more" href="https://drive.google.com/drive/folders/1SYvnxPheK5vYcfM0PclXx4oOu-r4Asyw" target="_blank" rel="noopener">See all videos</a>
+    </section>
+
     <section id="samples" class="wrap">
       <h2>Content samples</h2>
       <div class="grid three samples">
@@ -209,5 +233,10 @@
   </main>
 
   <footer class="wrap">© 2026 Samin Jafari Fesharaki</footer>
+  <script>
+    document.querySelectorAll("video").forEach(v => v.addEventListener("play", () => {
+      document.querySelectorAll("video").forEach(o => o !== v && o.pause());
+    }));
+  </script>
 </body>
 </html>
